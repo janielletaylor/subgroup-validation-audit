@@ -1,5 +1,7 @@
 # Reference implementation and exploratory results
 
+**Use of AI.** Claude (Anthropic), an AI assistant, wrote this reference implementation, ran the analysis and drafted the accompanying notes, working from the author's PLAN.md and scaffold. The author reviewed the code and results before adding them to this repository and is responsible for the analysis. Python results were cross-checked against an independent base-R recomputation (`R/crosscheck.R`).
+
 **Not pre-registered.** A pilot analysis on Fairlearn's copy of this dataset was run before PLAN.md was written, so every result below, including the primary comparison, is exploratory.
 
 This branch adds a worked reference implementation that follows `PLAN.md` and the notebook outline. `notebooks/audit.ipynb` (the scaffold to write yourself) and the `TODO`s in `PLAN.md` and `README.md` are left untouched.
