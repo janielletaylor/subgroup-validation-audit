@@ -1,0 +1,9 @@
+test,chi2,df,p,model,stratum
+slope differs (interaction),2.548379517989815,4,0.6359941461056475,Logistic regression,race_grp
+intercept differs,4.648842514787248,4,0.32526154828014053,Logistic regression,race_grp
+slope differs (interaction),7.348034412736524,5,0.19601633548795933,Logistic regression,payer_grp
+intercept differs,13.147622916496402,5,0.022033964382153978,Logistic regression,payer_grp
+slope differs (interaction),6.005860148401553,4,0.19871106128769886,Gradient boosting,race_grp
+intercept differs,4.525135655474514,4,0.33957743750528546,Gradient boosting,race_grp
+slope differs (interaction),2.7893025667654,5,0.7324297554346272,Gradient boosting,payer_grp
+intercept differs,12.191327907305094,5,0.03225814183028933,Gradient boosting,payer_grp
