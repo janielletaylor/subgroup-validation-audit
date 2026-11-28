@@ -1,0 +1,3 @@
+label,model,test,chi2,df,p
+PRIMARY,Logistic regression,slope differs (interaction),2.548379517989815,4,0.6359941461056475
+EXPLORATORY,Logistic regression,intercept differs,4.648842514787248,4,0.32526154828014053

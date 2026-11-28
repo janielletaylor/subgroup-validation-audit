@@ -1,0 +1,5 @@
+step,encounters,patients
+All encounters,101766,71518
+Excluding death or hospice discharge,99343,69990
+Excluding unknown gender,99340,69987
+First encounter per patient,69987,69987

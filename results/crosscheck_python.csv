@@ -1,0 +1,4 @@
+quantity,python
+overall AUROC (LR),0.6445968123651236
+"calibration slope (LR), Black",0.9526275552182523
+"false-negative rate (LR flag), Black",0.6647727272727273

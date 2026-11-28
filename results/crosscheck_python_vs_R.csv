@@ -1,0 +1,4 @@
+"quantity","python","R","abs_diff","agree"
+"overall AUROC (LR)",0.644596812365124,0.644596812365124,0,TRUE
+"calibration slope (LR), Black",0.952627555218252,0.95262755521825,2.66453525910038e-15,TRUE
+"false-negative rate (LR flag), Black",0.664772727272727,0.664772727272727,0,TRUE
