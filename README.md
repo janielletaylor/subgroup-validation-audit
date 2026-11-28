@@ -11,7 +11,7 @@ TODO: 3 sentences in plain language. Lead with the primary result, including a n
 Diabetes 130-US Hospitals (UCI, 1999-2008). TODO: n patients, n encounters after exclusions.
 
 ## Method
-1. Analysis plan committed before results (`PLAN.md`), structured around the TRIPOD+AI reporting statement. TODO: say whether you completed the checklist.
+1. Analysis plan (`PLAN.md`), structured around the TRIPOD+AI reporting statement. TODO: say whether you completed the checklist.
 2. Patient-level train/test split.
 3. Logistic regression and gradient boosting.
 4. Primary analysis: calibration slope by race, with a race-by-log-odds interaction test.
