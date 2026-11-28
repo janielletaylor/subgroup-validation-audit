@@ -2,7 +2,7 @@
 
 **Question.** Is a 30-day readmission risk model equally well calibrated across race and insurance groups?
 
-**Status.** TODO (in progress / complete, date).
+**Status.** In progress.
 
 ## Summary
 TODO: 3 sentences in plain language. Lead with the primary result, including a null result if that is what you found.
