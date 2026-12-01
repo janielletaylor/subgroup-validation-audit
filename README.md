@@ -33,6 +33,7 @@ Outcome: readmission within 30 days (`readmitted == "<30"`), which occurred in 6
 4. **Primary analysis.** Calibration slope by race on the test set, with a likelihood-ratio test of a race × logit(predicted risk) interaction.
 5. **Exploratory analyses.** Calibration intercept and observed/expected (O/E) ratio by race and insurance; AUROC by group; false-negative rate, false-positive rate and positive predictive value at a top-20% flag; decision-curve analysis. Confidence intervals are 95%, from bootstrap resampling of patients where noted.
 6. **Verification.** Three numbers are recomputed independently in base R (`R/crosscheck.R`) and agree to within 3e-15. A full re-run from a clean environment reproduces every table in `results/` exactly.
+7. **Use of AI.** The analysis code was written and run by an AI assistant (Claude, Anthropic), which also proposed the analytic choices not fixed in the original plan; see [Contributions and use of AI](#contributions-and-use-of-ai).
 
 ## Results
 
@@ -113,14 +114,25 @@ requirements.txt               pinned Python packages
 
 ## Contributions and use of AI
 
-- **Janielle K. Taylor** set the research question, created the project scaffold and committed the initial analysis plan (6 November 2026), and merged the AI-written changes through pull requests.
-- **Claude (Anthropic)**, an AI assistant, wrote the analysis notebook and the R cross-check, ran the analysis, and drafted `RESULTS.md`, the later sections of `PLAN.md` and this README, working from the author's plan.
+The work recorded in this repository from 27 November to 1 December 2026 was carried out with Claude (Anthropic), an AI assistant, accessed through Claude Code. In line with ICMJE and COPE guidance, the AI is not an author; its role is listed task by task below.
 
-The author is responsible for the content. The commit history records who wrote each change.
+| Task | Done by |
+|---|---|
+| Research question, project scaffold and initial analysis plan (committed 6 November 2026) | Janielle K. Taylor |
+| Analytic choices left open by that plan (exclusions, category groupings, predictors, flag threshold, monitoring thresholds) | Proposed by Claude; documented in `PLAN.md` |
+| Analysis code (`notebooks/audit.ipynb`) and R cross-check (`R/crosscheck.R`) | Written and run by Claude |
+| Results tables and figures | Produced by that code |
+| `RESULTS.md`, the later sections of `PLAN.md`, and this README | Drafted by Claude |
+| Verification: R cross-check, full re-run from a clean environment, numbers in the documentation checked against `results/` | Carried out by Claude |
+| Merging changes into this repository | Janielle K. Taylor |
+
+Janielle K. Taylor is responsible for the content. Commits written by Claude are marked as such in the commit history.
 
 ## Citation
 
 Data: Clore J, Cios K, DeShazo J, Strack B. *Diabetes 130-US Hospitals for Years 1999-2008*. UCI Machine Learning Repository; 2014. https://doi.org/10.24432/C5230J. Original study: Strack B, et al. *BioMed Research International*. 2014;2014:781670.
+
+AI assistant: Anthropic. (2026). *Claude* [Large language model]. https://claude.com/claude-code
 
 To cite this repository, use the "Cite this repository" button (from `CITATION.cff`).
 
