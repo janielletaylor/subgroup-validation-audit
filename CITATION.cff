@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Subgroup calibration audit of a 30-day readmission model"
+abstract: >-
+  An exploratory audit of whether a 30-day readmission risk model is equally well
+  calibrated across race and insurance groups, using the UCI Diabetes 130-US
+  Hospitals data (1999-2008). Includes calibration by subgroup, fairness metrics,
+  decision-curve analysis and an independent cross-check in R. A practice run of
+  the methods planned for Aim 2 of the author's proposed dissertation.
+type: software
+authors:
+  - family-names: Taylor
+    given-names: Janielle K.
+repository-code: "https://github.com/janielletaylor/subgroup-validation-audit"
+date-released: "2026-12-01"
+keywords:
+  - algorithmic fairness
+  - calibration
+  - clinical prediction model
+  - health equity
+  - hospital readmission
+references:
+  - type: data
+    title: "Diabetes 130-US Hospitals for Years 1999-2008"
+    authors:
+      - family-names: Clore
+        given-names: John
+      - family-names: Cios
+        given-names: Krzysztof
+      - family-names: DeShazo
+        given-names: Jon
+      - family-names: Strack
+        given-names: Beata
+    year: 2014
+    publisher:
+      name: "UCI Machine Learning Repository"
+    doi: "10.24432/C5230J"
+    license: CC-BY-4.0

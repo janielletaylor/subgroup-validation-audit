@@ -1,3 +1,5 @@
+# Written by Claude (Anthropic), an AI assistant, November 2026.
+# See README, "Contributions and use of AI".
 # R cross-check (PLAN.md section 13). Base R only, no packages.
 # Run from the repo root after the notebook:  Rscript R/crosscheck.R
 d  <- read.csv("results/test_predictions.csv")
