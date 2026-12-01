@@ -29,10 +29,16 @@ TODO: primary comparison, then secondary. Embed figures from `figures/`.
 - TODO: add anything else you found.
 
 ## Reproduce
+1. Download `diabetic_data.csv` from UCI into `data/` and check its SHA-256 (see `data/README.md`).
+2. Install the pinned environment (Python 3.13) and run the analysis (about 2 minutes):
 ```
 pip install -r requirements.txt
-jupyter notebook notebooks/audit.ipynb
+cd notebooks
+jupyter nbconvert --to notebook --execute audit_reference.ipynb --output audit_reference_executed.ipynb
+cd ..
+Rscript R/crosscheck.R
 ```
+Every table in `results/` should match the committed version exactly.
 
 ## Author
 Janielle K. Taylor, MSPH
