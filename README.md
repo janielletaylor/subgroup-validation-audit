@@ -33,7 +33,7 @@ Outcome: readmission within 30 days (`readmitted == "<30"`), which occurred in 6
 4. **Primary analysis.** Calibration slope by race on the test set, with a likelihood-ratio test of a race × logit(predicted risk) interaction.
 5. **Exploratory analyses.** Calibration intercept and observed/expected (O/E) ratio by race and insurance; AUROC by group; false-negative rate, false-positive rate and positive predictive value at a top-20% flag; decision-curve analysis. Confidence intervals are 95%, from bootstrap resampling of patients where noted.
 6. **Verification.** Three numbers are recomputed independently in base R (`R/crosscheck.R`) and agree to within 3e-15. A full re-run from a clean environment reproduces every table in `results/` exactly.
-7. **Use of AI.** The analysis code was written and run by an AI assistant (Claude, Anthropic), which also proposed the analytic choices not fixed in the original plan; see [Contributions and use of AI](#contributions-and-use-of-ai).
+7. **Use of AI.** An AI assistant (Claude, Anthropic) drafted the project scaffold and initial plan, was used for the pilot, wrote and ran the analysis code, and proposed the analytic choices the plan left open; see [Contributions and use of AI](#contributions-and-use-of-ai).
 
 ## Results
 
@@ -114,11 +114,12 @@ requirements.txt               pinned Python packages
 
 ## Contributions and use of AI
 
-The work recorded in this repository from 27 November to 1 December 2026 was carried out with Claude (Anthropic), an AI assistant, accessed through Claude Code. In line with ICMJE and COPE guidance, the AI is not an author; its role is listed task by task below.
+Claude (Anthropic), an AI assistant, was used throughout this project. It drafted the project scaffold committed on 6 November 2026, was used for the earlier pilot analysis, and, accessed through Claude Code from 27 November to 1 December 2026, wrote and ran the analysis and drafted the documentation. In line with ICMJE and COPE guidance, the AI is not an author; its role is listed task by task below.
 
 | Task | Done by |
 |---|---|
-| Research question, project scaffold and initial analysis plan (committed 6 November 2026) | Janielle K. Taylor |
+| Project scaffold, including the analysis-plan template with the question, primary comparison and hypotheses (committed 6 November 2026) | Drafted by Claude; edited and committed by Janielle K. Taylor |
+| Pilot analysis on Fairlearn's copy of the data, before the plan was written (not in this repository) | Done with Claude |
 | Analytic choices left open by that plan (exclusions, category groupings, predictors, flag threshold, monitoring thresholds) | Proposed by Claude; documented in `PLAN.md` |
 | Analysis code (`notebooks/audit.ipynb`) and R cross-check (`R/crosscheck.R`) | Written and run by Claude |
 | Results tables and figures | Produced by that code |

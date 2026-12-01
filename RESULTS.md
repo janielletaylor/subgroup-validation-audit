@@ -2,7 +2,7 @@
 
 All results are exploratory: a pilot on another copy of the data preceded the analysis plan, and some analytic details were set after results had been seen (see the provenance note in [`PLAN.md`](PLAN.md)). "PRIMARY" marks the main question the audit answers, not a confirmatory test. Every number below comes from a file in `results/`; the notebook that produces them is `notebooks/audit.ipynb` (outputs in `notebooks/audit_executed.ipynb`).
 
-**Use of AI.** Claude (Anthropic), an AI assistant accessed through Claude Code, wrote the analysis code, proposed the analytic choices the author's plan left open, ran the analysis and drafted this document (27 November to 1 December 2026). Python results were cross-checked against a separate base-R recomputation (`R/crosscheck.R`), also written by Claude. Janielle K. Taylor reviewed the code and results. See README, "Contributions and use of AI".
+**Use of AI.** Claude (Anthropic), an AI assistant accessed through Claude Code, wrote the analysis code, proposed the analytic choices the original plan left open, ran the analysis and drafted this document (27 November to 1 December 2026). Python results were cross-checked against a separate base-R recomputation (`R/crosscheck.R`), also written by Claude. Janielle K. Taylor reviewed the code and results. See README, "Contributions and use of AI".
 
 ## Run and verification
 
