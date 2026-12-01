@@ -2,7 +2,7 @@
 
 **Question.** Is a 30-day readmission risk model equally well calibrated across race and insurance groups?
 
-**Purpose.** A practice run of the methods planned for the author's dissertation Aim 2, using public data and a stand-in model.
+**Purpose.** A practice run of the methods planned for Aim 2 of the author's proposed dissertation, using public data and a stand-in model.
 
 **Status.** Complete, December 2026. All results are exploratory (see [Analysis plan](#methods)).
 
