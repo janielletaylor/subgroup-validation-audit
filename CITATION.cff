@@ -5,7 +5,8 @@ abstract: >-
   An exploratory audit of whether a 30-day readmission risk model is equally well
   calibrated across race and insurance groups, using the UCI Diabetes 130-US
   Hospitals data (1999-2008). Includes calibration by subgroup, fairness metrics,
-  decision-curve analysis and an independent cross-check in R.
+  decision-curve analysis and an independent cross-check in R. A practice run of
+  the methods planned for the author's dissertation Aim 2.
 type: software
 authors:
   - family-names: Taylor

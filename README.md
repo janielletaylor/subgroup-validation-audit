@@ -2,6 +2,8 @@
 
 **Question.** Is a 30-day readmission risk model equally well calibrated across race and insurance groups?
 
+**Purpose.** A practice run of the methods planned for the author's dissertation Aim 2, using public data and a stand-in model.
+
 **Status.** Complete, December 2026. All results are exploratory (see [Analysis plan](#methods)).
 
 ## Summary
@@ -33,7 +35,7 @@ Outcome: readmission within 30 days (`readmitted == "<30"`), which occurred in 6
 4. **Primary analysis.** Calibration slope by race on the test set, with a likelihood-ratio test of a race × logit(predicted risk) interaction.
 5. **Exploratory analyses.** Calibration intercept and observed/expected (O/E) ratio by race and insurance; AUROC by group; false-negative rate, false-positive rate and positive predictive value at a top-20% flag; decision-curve analysis. Confidence intervals are 95%, from bootstrap resampling of patients where noted.
 6. **Verification.** Three numbers are recomputed independently in base R (`R/crosscheck.R`) and agree to within 3e-15. A full re-run from a clean environment reproduces every table in `results/` exactly.
-7. **Use of AI.** An AI assistant (Claude, Anthropic) drafted the project scaffold and initial plan, was used for the pilot, wrote and ran the analysis code, and proposed the analytic choices the plan left open; see [Contributions and use of AI](#contributions-and-use-of-ai).
+7. **Use of AI.** An AI assistant (Claude, Anthropic) drafted the project scaffold and initial plan from the author's research question, was used for the pilot, wrote and ran the analysis code, and proposed the analytic choices the plan left open; see [Contributions and use of AI](#contributions-and-use-of-ai).
 
 ## Results
 
@@ -114,10 +116,11 @@ requirements.txt               pinned Python packages
 
 ## Contributions and use of AI
 
-Claude (Anthropic), an AI assistant, was used throughout this project. It drafted the project scaffold committed on 6 November 2026, was used for the earlier pilot analysis, and, accessed through Claude Code from 27 November to 1 December 2026, wrote and ran the analysis and drafted the documentation. In line with ICMJE and COPE guidance, the AI is not an author; its role is listed task by task below.
+Claude (Anthropic), an AI assistant, was used throughout this project. It drafted the project scaffold around Janielle K. Taylor's research question; she edited the scaffold and committed it on 6 November 2026. Claude was also used for the earlier pilot analysis and, accessed through Claude Code from 27 November to 1 December 2026, wrote and ran the analysis and drafted the documentation. In line with ICMJE and COPE guidance, the AI is not an author; its role is listed task by task below.
 
 | Task | Done by |
 |---|---|
+| Research question | Janielle K. Taylor |
 | Project scaffold, including the analysis-plan template with the question, primary comparison and hypotheses (committed 6 November 2026) | Drafted by Claude; edited and committed by Janielle K. Taylor |
 | Pilot analysis on Fairlearn's copy of the data, before the plan was written (not in this repository) | Done with Claude |
 | Analytic choices left open by that plan (exclusions, category groupings, predictors, flag threshold, monitoring thresholds) | Proposed by Claude; documented in `PLAN.md` |
