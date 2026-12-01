@@ -124,6 +124,7 @@ The work recorded in this repository from 27 November to 1 December 2026 was car
 | Results tables and figures | Produced by that code |
 | `RESULTS.md`, the later sections of `PLAN.md`, and this README | Drafted by Claude |
 | Verification: R cross-check, full re-run from a clean environment, numbers in the documentation checked against `results/` | Carried out by Claude |
+| Review of the code and results | Janielle K. Taylor |
 | Merging changes into this repository | Janielle K. Taylor |
 
 Janielle K. Taylor is responsible for the content. Commits written by Claude are marked as such in the commit history.
