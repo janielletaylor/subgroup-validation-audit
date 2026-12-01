@@ -1,4 +1,19 @@
+# Raw data (public, CC BY 4.0, but large; download it yourself, see data/README.md)
 data/*.csv
+data/*.zip
+
+# Patient-level test-set predictions written by the notebook (Step 8) and read by R/crosscheck.R
+results/test_predictions.csv
+
+# Python / Jupyter
 .ipynb_checkpoints/
 __pycache__/
 .venv/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# macOS Finder metadata
+.DS_Store
